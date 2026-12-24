@@ -11,8 +11,8 @@ android {
         applicationId = "com.aivision.terminal.v5"
         minSdk = 26
         targetSdk = 34
-        versionCode = 10
-        versionName = "5.0"
+        versionCode = 11
+        versionName = "5.1"
     }
 
     buildTypes {
