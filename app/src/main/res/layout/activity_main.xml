@@ -4,29 +4,73 @@
     android:layout_height="match_parent"
     android:background="#0B0F17"
     android:padding="16dp">
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical">
+
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="AI Vision Terminal v5.1"
+            android:text="AI Vision Terminal v5.2"
             android:textColor="#FFFFFF"
             android:textSize="20sp"
             android:textStyle="bold"
             android:gravity="center"
-            android:layout_marginBottom="16dp" />
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvPlatform"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="المنصة: —"
+            android:textColor="#93C5FD"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnSwitchPlatform"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="تبديل المنصة" />
+
+        <Button
+            android:id="@+id/btnCalibrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="معايرة المنطقة فوق التطبيقات" />
+
+        <TextView
+            android:id="@+id/tvRoiInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="ROI: —"
+            android:textColor="#CBD5E1"
+            android:textSize="13sp"
+            android:lineSpacingExtra="4dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#1E293B"
+            android:layout_marginTop="14dp"
+            android:layout_marginBottom="14dp" />
+
         <Button
             android:id="@+id/btnPickImage"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="اختيار صورة شارت للتحليل" />
+
         <TextView
             android:id="@+id/tvResult"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
+            android:layout_marginTop="14dp"
             android:text="لم يتم اختيار صورة بعد"
             android:textColor="#E2E8F0"
             android:textSize="15sp"
